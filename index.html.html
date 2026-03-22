@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tiffany M. Graves — L&D Portfolio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+</style>
+<style>
+  /* Fallback font stack if Google Fonts unavailable */
+  :root {
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-body: 'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
+  }
+</style>
+<style>
+  :root {
+    --navy: #0f2744;
+    --blue: #1a4a8a;
+    --gold: #c9933a;
+    --gold-light: #e8b96a;
+    --cream: #faf7f2;
+    --white: #ffffff;
+    --gray: #6b7280;
+    --light-gray: #f1ede6;
+    --text: #1a1a2e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+    padding: 80px 60px 70px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -120px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,147,58,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 40%;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(26,74,138,0.4) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: rgba(201,147,58,0.2);
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+    border: 1px solid rgba(201,147,58,0.3);
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.05;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+    color: rgba(255,255,255,0.65);
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    margin-bottom: 36px;
+    max-width: 560px;
+    line-height: 1.7;
+  }
+
+  .hero-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .hero-contact a, .hero-contact span {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s;
+  }
+
+  .hero-contact a:hover { color: var(--gold-light); }
+
+  .hero-contact .dot {
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: rgba(201,147,58,0.5);
+  }
+
+  .certs-strip {
+    background: var(--blue);
+    padding: 18px 60px;
+    display: flex;
+    gap: 0;
+    overflow: hidden;
+  }
+
+  .certs-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .cert-badge {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.85);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    white-space: nowrap;
+  }
+
+  /* MAIN */
+  .main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 70px 60px;
+  }
+
+  /* SECTION HEADERS */
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  .section-label-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .section-label-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(201,147,58,0.4), transparent);
+  }
+
+  /* PROFILE SECTION */
+  .profile-section {
+    margin-bottom: 72px;
+  }
+
+  .profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 0;
+  }
+
+  .profile-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 28px 24px;
+    border-top: 3px solid var(--gold);
+    box-shadow: 0 2px 20px rgba(15,39,68,0.06);
+  }
+
+  .profile-card-icon {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .profile-card h3 {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .profile-card p {
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.7;
+  }
+
+  /* PROJECTS */
+  .projects-section {
+    margin-bottom: 72px;
+  }
+
+  .project-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 30px rgba(15,39,68,0.08);
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .project-card.animate {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .project-card.animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .project-header {
+    padding: 32px 40px 28px;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project-header::after {
+    content: '';
+    position: absolute;
+    right: -30px; top: -30px;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .project-number {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+    opacity: 0.8;
+  }
+
+  .project-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .meta-pill {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.8);
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .project-body {
+    padding: 36px 40px;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 32px;
+  }
+
+  .project-section-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--light-gray);
+  }
+
+  .objective-text {
+    font-size: 15px;
+    color: var(--gray);
+    line-height: 1.75;
+  }
+
+  /* MODULES */
+  .modules-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+
+  .module-item {
+    background: var(--light-gray);
+    border-radius: 8px;
+    padding: 16px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .module-num {
+    background: var(--navy);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .module-content h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .module-content p {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.5;
+  }
+
+  /* MATERIALS */
+  .materials-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+
+  .material-tag {
+    background: rgba(26,74,138,0.07);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 4px;
+    border: 1px solid rgba(26,74,138,0.15);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .material-tag::before {
+    content: '📄';
+    font-size: 11px;
+  }
+
+  /* OUTCOMES */
+  .outcomes-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .outcomes-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.5;
+  }
+
+  .outcomes-list li::before {
+    content: '✓';
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* SKILLS SECTION */
+  .skills-section {
+    margin-bottom: 72px;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .skill-group {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 2px 20px rgba(15,39,68,0.06);
+  }
+
+  .skill-group h3 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+    display: inline-block;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .skill-tag {
+    background: var(--light-gray);
+    color: var(--text);
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: 400;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    padding: 48px 60px;
+    text-align: center;
+  }
+
+  .footer-inner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .footer-name {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .footer-tagline {
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 24px;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    color: var(--gold-light);
+    font-size: 13px;
+    font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+    text-decoration: none;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+
+  .footer-links a:hover { opacity: 1; }
+
+  @media print {
+    .project-card, .testimonial-card { opacity: 1 !important; transform: none !important; break-inside: avoid; }
+    body { background: white; }
+  }
+
+  /* TESTIMONIALS */
+  .testimonials-section {
+    margin-bottom: 72px;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 32px 30px 28px;
+    box-shadow: 0 4px 24px rgba(15,39,68,0.07);
+    position: relative;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .testimonial-card.animate {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  .testimonial-card.animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .quote-mark {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 64px;
+    line-height: 1;
+    color: var(--gold);
+    opacity: 0.4;
+    margin-bottom: -12px;
+    display: block;
+  }
+
+  .testimonial-text {
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 24px;
+    font-style: italic;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid var(--light-gray);
+    padding-top: 18px;
+  }
+
+  .author-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+  }
+
+  .author-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 3px;
+  }
+
+  .author-title {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.4;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 680px) {
+    .hero, .main { padding-left: 24px; padding-right: 24px; }
+    .certs-strip { padding-left: 24px; padding-right: 24px; }
+    .two-col, .modules-grid, .outcomes-list, .profile-grid, .skills-grid, .testimonials-grid { grid-template-columns: 1fr; }
+    .project-body { padding: 24px; }
+    .project-header { padding: 24px; }
+    footer { padding: 40px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Professional Portfolio</div>
+    <h1>Tiffany M. <span>Graves</span></h1>
+    <p class="hero-subtitle">Learning & Development Specialist transforming complex systems into clear, engaging learning experiences — across federal agencies, international consulting, and AI-driven environments.</p>
+    <div class="hero-contact">
+      <span>📍 Greensboro, NC</span>
+      <div class="dot"></div>
+      <a href="tel:4083158335">📞 (408) 315-8335</a>
+      <div class="dot"></div>
+      <a href="mailto:tmgraves04&#64;gmail.com">✉ tmgraves04&#64;gmail.com</a>
+      <div class="dot"></div>
+      <a href="https://www.linkedin.com/in/tiffanymgraves" target="_blank">🔗 linkedin.com/in/tiffanymgraves</a>
+    </div>
+    <div style="margin-top:32px;">
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTS STRIP -->
+<div class="certs-strip">
+  <div class="certs-inner">
+    <span style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-right:8px;">Credentials</span>
+    <span class="cert-badge">CPLP</span>
+    <span class="cert-badge">CCT</span>
+    <span class="cert-badge">CAPM</span>
+    <span class="cert-badge">Lean Six Sigma Green Belt</span>
+    <span class="cert-badge">AI Data Annotation</span>
+    <span class="cert-badge">Generative AI Evaluation</span>
+    <span class="cert-badge">ML Data Labeling</span>
+    <span class="cert-badge">M&E Certified</span>
+    <span style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-left:16px;margin-right:8px;">LMS</span>
+    <span class="cert-badge">Moodle</span>
+    <span class="cert-badge">Canvas</span>
+    <span class="cert-badge">Blackboard</span>
+    <span class="cert-badge">TalentLMS</span>
+    <span class="cert-badge">Docebo</span>
+    <span class="cert-badge">AgLearn</span>
+    <span class="cert-badge">Conservation Webinar Portal</span>
+    <span style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-left:16px;margin-right:8px;">Authoring</span>
+    <span class="cert-badge">Articulate 360</span>
+    <span class="cert-badge">Rise</span>
+    <span class="cert-badge">Adobe Captivate</span>
+    <span style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-left:16px;margin-right:8px;">Surveys</span>
+    <span class="cert-badge">SurveyMonkey</span>
+    <span class="cert-badge">Qualtrics</span>
+    <span class="cert-badge">Microsoft Forms</span>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- PROFILE -->
+  <section class="profile-section">
+    <div class="section-label">
+      <span class="section-label-text">About Me</span>
+      <div class="section-label-line"></div>
+    </div>
+    <div class="profile-grid">
+      <div class="profile-card">
+        <div class="profile-card-icon">🎓</div>
+        <h3>Experience</h3>
+        <p>10+ years designing and delivering training programs across federal, international, and consulting environments for groups of 25–30 participants.</p>
+      </div>
+      <div class="profile-card">
+        <div class="profile-card-icon">🤖</div>
+        <h3>AI & Technology</h3>
+        <p>Certified in AI data annotation, model evaluation, and generative AI quality assurance — bridging traditional L&D with emerging technology.</p>
+      </div>
+      <div class="profile-card">
+        <div class="profile-card-icon">📊</div>
+        <h3>Data & QA</h3>
+        <p>Deep background in GIS, data quality assurance, and process improvement — bringing an analytical lens to every learning solution I design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects-section">
+    <div class="section-label">
+      <span class="section-label-text">Featured Projects</span>
+      <div class="section-label-line"></div>
+    </div>
+
+    <!-- PROJECT 1 -->
+    <div class="project-card" id="p1">
+      <div class="project-header">
+        <div class="project-number">Project 01 · USDA / NRCS</div>
+        <div class="project-title">Virtual Training Webinar: Conservation Systems & Workflow Training</div>
+        <div class="project-meta">
+          <span class="meta-pill">🖥 Live Virtual Webinar</span>
+          <span class="meta-pill">👥 25–30 Participants</span>
+          <span class="meta-pill">🏛 Federal Staff & Field Personnel</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="two-col">
+          <div>
+            <div class="project-section-title">Objective</div>
+            <p class="objective-text">To improve staff understanding of conservation tools, workflows, and documentation processes while ensuring consistency across teams.</p>
+          </div>
+          <div>
+            <div class="project-section-title">Delivery Method</div>
+            <p class="objective-text">Live virtual webinar via Zoom/Teams with recorded sessions added to an on-demand training library for continued access.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Training Modules</div>
+        <div class="modules-grid">
+          <div class="module-item">
+            <div class="module-num">1</div>
+            <div class="module-content">
+              <h4>System Overview</h4>
+              <p>Conservation tools, platform navigation, SharePoint resource access</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">2</div>
+            <div class="module-content">
+              <h4>Workflow Training</h4>
+              <p>Standard processes, data entry expectations, common error prevention</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">3</div>
+            <div class="module-content">
+              <h4>Practical Application</h4>
+              <p>Real-world scenarios, case examples, hands-on task walkthroughs</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">4</div>
+            <div class="module-content">
+              <h4>Q&A + Support</h4>
+              <p>Open discussion, troubleshooting, post-training support resources</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section-title">Materials Created</div>
+        <div class="materials-list">
+          <span class="material-tag">Webinar Slide Deck</span>
+          <span class="material-tag">Step-by-Step Job Aids</span>
+          <span class="material-tag">Recorded Training Sessions</span>
+          <span class="material-tag">SharePoint Training Resource Hub</span>
+        </div>
+
+        <div class="project-section-title">Outcomes & Impact</div>
+        <ul class="outcomes-list">
+          <li>Improved staff confidence in system usage</li>
+          <li>Increased consistency in workflows and documentation</li>
+          <li>Reduced common user errors through standardized training</li>
+          <li>On-demand library for continuous team access</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project-card" id="p2">
+      <div class="project-header">
+        <div class="project-number">Project 02 · Customer Support Training</div>
+        <div class="project-title">Customer Support & System Navigation Training Program</div>
+        <div class="project-meta">
+          <span class="meta-pill">🔀 Blended Learning</span>
+          <span class="meta-pill">👥 New Team Members & Support Staff</span>
+          <span class="meta-pill">🖥 Non-Technical Audience</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="two-col">
+          <div>
+            <div class="project-section-title">Objective</div>
+            <p class="objective-text">To equip users with the skills to efficiently navigate systems, resolve common issues, and improve response time and user satisfaction.</p>
+          </div>
+          <div>
+            <div class="project-section-title">Delivery Method</div>
+            <p class="objective-text">Blended learning approach combining live instructor-led sessions with quick reference materials for independent use.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Training Modules</div>
+        <div class="modules-grid">
+          <div class="module-item">
+            <div class="module-num">1</div>
+            <div class="module-content">
+              <h4>System Basics</h4>
+              <p>Interface navigation, key features, user roles and permissions</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">2</div>
+            <div class="module-content">
+              <h4>Common Tasks</h4>
+              <p>Daily task walkthroughs, data entry, records and documentation</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">3</div>
+            <div class="module-content">
+              <h4>Issue Resolution</h4>
+              <p>Identifying issues, troubleshooting steps, escalation best practices</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">4</div>
+            <div class="module-content">
+              <h4>Communication & Support</h4>
+              <p>Clear user guidance, step-by-step support, professional interaction</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section-title">Materials Created</div>
+        <div class="materials-list">
+          <span class="material-tag">Quick Start Guide (1-Page Reference)</span>
+          <span class="material-tag">Step-by-Step Process Checklist</span>
+          <span class="material-tag">FAQ Document</span>
+          <span class="material-tag">Sample Response Templates</span>
+        </div>
+
+        <div class="project-section-title">Outcomes & Impact</div>
+        <ul class="outcomes-list">
+          <li>Improved response time and user satisfaction</li>
+          <li>Reduced repeated questions through clear documentation</li>
+          <li>Increased user confidence and independence</li>
+          <li>Scalable reference materials for ongoing onboarding</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJECT 3 -->
+    <div class="project-card" id="p3">
+      <div class="project-header">
+        <div class="project-number">Project 03 · PathWise Analytics</div>
+        <div class="project-title">Enumerator Field Training Program (3-Day Intensive)</div>
+        <div class="project-meta">
+          <span class="meta-pill">🌍 International / Field-Based</span>
+          <span class="meta-pill">👥 20+ Participants</span>
+          <span class="meta-pill">📱 KoboToolbox & Mobile Tools</span>
+          <span class="meta-pill">🎓 Mixed Experience Levels</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="two-col">
+          <div>
+            <div class="project-section-title">Objective</div>
+            <p class="objective-text">To prepare field staff with mixed experience levels to accurately collect, record, and manage data while upholding ethical standards, ensuring consistency, and maintaining data quality across all project locations — from first-time enumerators to experienced field professionals.</p>
+          </div>
+          <div>
+            <div class="project-section-title">Delivery Method</div>
+            <p class="objective-text">In-person 3-day intensive combining classroom instruction, live tool demonstrations, hands-on field simulation exercises, and structured QA practice. Supplemented by real-time coaching during training and post-training field supervision to reinforce learning in the field.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Daily Training Breakdown</div>
+        <div class="modules-grid">
+          <div class="module-item">
+            <div class="module-num" style="background:var(--gold);color:var(--navy);">1</div>
+            <div class="module-content">
+              <h4>Day 1 — Foundations & Ethics</h4>
+              <p>Project background, goals, and data collection objectives · Enumerator roles, responsibilities, and code of conduct · Data ethics, confidentiality protocols, and informed consent procedures · Introduction to tools: KoboToolbox, mobile devices, and paper backup forms · Setting expectations for data quality standards</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num" style="background:var(--gold);color:var(--navy);">2</div>
+            <div class="module-content">
+              <h4>Day 2 — Tools & Data Collection</h4>
+              <p>Step-by-step KoboToolbox walkthrough on mobile devices · GPS coordinate capture and media (photo/audio) uploads · Survey logic: skip patterns, required fields, and validation rules · Practice sessions using real survey forms in a controlled environment · Identifying and resolving common data entry errors before they reach the field</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num" style="background:var(--gold);color:var(--navy);">3</div>
+            <div class="module-content">
+              <h4>Day 3 — Field Simulation & QA</h4>
+              <p>Mock interviews simulating real field conditions and respondent scenarios · Identifying, flagging, and correcting common data collection errors · Data validation techniques and quality control review processes · Field troubleshooting: connectivity issues, device failures, and form errors · Final readiness assessment before deployment</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num" style="background:var(--gold);color:var(--navy);">+</div>
+            <div class="module-content">
+              <h4>Ongoing Post-Training Support</h4>
+              <p>Real-time coaching and Q&A during all three training days · Post-training field supervision to monitor data quality in live conditions · Ongoing technical support via communication channels for tool and form issues · Error tracking and feedback loops to continuously improve data collection</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section-title">Tools & Technology Used</div>
+        <div class="materials-list">
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">📱 KoboToolbox</span>
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">🗺 GPS & Geolocation Capture</span>
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">📋 ODK Forms</span>
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">📷 Mobile Media Uploads</span>
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">📊 Excel QA Tracking</span>
+          <span class="material-tag" style="background:rgba(201,147,58,0.08);border-color:rgba(201,147,58,0.25);color:#8a6020;">🐍 Python (Data Workflow Automation)</span>
+        </div>
+
+        <div class="project-section-title">Materials Created</div>
+        <div class="materials-list">
+          <span class="material-tag">Enumerator Training Manual</span>
+          <span class="material-tag">Fieldwork Checklist</span>
+          <span class="material-tag">Data Collection Protocol Guide</span>
+          <span class="material-tag">Sample Survey Forms (KoboToolbox)</span>
+          <span class="material-tag">QA Guidelines & Error Tracking Sheet</span>
+          <span class="material-tag">Informed Consent Scripts</span>
+          <span class="material-tag">Field Troubleshooting Reference Card</span>
+        </div>
+
+        <div class="project-section-title">Challenges & Solutions</div>
+        <div class="two-col" style="margin-bottom:28px;">
+          <div style="background:var(--light-gray);border-radius:8px;padding:18px 20px;">
+            <p style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Challenge</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Participants ranged from first-time data collectors to experienced field staff, creating wide skill gaps and varying learning paces within the same cohort.</p>
+          </div>
+          <div style="background:rgba(26,74,138,0.05);border-radius:8px;padding:18px 20px;border-left:3px solid var(--blue);">
+            <p style="font-size:12px;font-weight:700;color:var(--blue);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Solution</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Designed tiered training activities with foundational and advanced tracks, paired experienced participants as peer coaches during practice sessions, and provided differentiated job aids for each skill level.</p>
+          </div>
+        </div>
+        <div class="two-col" style="margin-bottom:28px;">
+          <div style="background:var(--light-gray);border-radius:8px;padding:18px 20px;">
+            <p style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Challenge</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Field locations had unreliable internet connectivity, creating risk of data loss and failed form submissions during live data collection.</p>
+          </div>
+          <div style="background:rgba(26,74,138,0.05);border-radius:8px;padding:18px 20px;border-left:3px solid var(--blue);">
+            <p style="font-size:12px;font-weight:700;color:var(--blue);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Solution</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Trained enumerators on KoboToolbox's offline data collection mode and built paper backup protocols into the fieldwork checklist to ensure zero data loss even in low-connectivity environments.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Outcomes & Impact</div>
+        <ul class="outcomes-list">
+          <li>Improved data accuracy and consistency across all field teams</li>
+          <li>Reduced data entry errors through structured QA and error tracking</li>
+          <li>Increased enumerator confidence and fieldwork readiness across experience levels</li>
+          <li>Strengthened adherence to ethical and data protection standards</li>
+          <li>Zero data loss in low-connectivity environments through offline protocols</li>
+          <li>Faster field deployment through clear, role-specific reference materials</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJECT 4 -->
+    <div class="project-card" id="p4">
+      <div class="project-header">
+        <div class="project-number">Project 04 · Sample Program</div>
+        <div class="project-title">New Hire Onboarding Training Program</div>
+        <div class="project-meta">
+          <span class="meta-pill">🏢 New Employees</span>
+          <span class="meta-pill">👥 Technical & Non-Technical Mix</span>
+          <span class="meta-pill">📅 3-Day Structured Program</span>
+          <span class="meta-pill">🎯 Performance-Focused</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="two-col">
+          <div>
+            <div class="project-section-title">Objective</div>
+            <p class="objective-text">To reduce onboarding time and accelerate early performance for new hires by delivering a structured, role-relevant learning experience that builds confidence, system fluency, and workflow readiness from day one — for both technical and non-technical employees.</p>
+          </div>
+          <div>
+            <div class="project-section-title">Delivery Method</div>
+            <p class="objective-text">Blended 3-day onboarding program combining live facilitated sessions, hands-on system practice, peer shadowing, and scenario-based exercises — supported by job aids and quick reference materials for continued independent use after onboarding ends.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Daily Training Breakdown</div>
+        <div class="modules-grid">
+          <div class="module-item">
+            <div class="module-num">1</div>
+            <div class="module-content">
+              <h4>Day 1 — Orientation & Systems Introduction</h4>
+              <p>Organization overview: mission, structure, values, and team introductions · Role expectations, performance standards, and success benchmarks · Systems introduction: logging in, navigating key platforms, and understanding user permissions · Account setup: email, tools, and access provisioning · Introduction to internal communication channels and documentation standards</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">2</div>
+            <div class="module-content">
+              <h4>Day 2 — Core Workflows & Hands-On Practice</h4>
+              <p>Step-by-step walkthroughs of daily core workflows and standard operating procedures · Data entry expectations, record management, and documentation requirements · Hands-on practice using real systems with guided exercises and structured feedback · Common errors and how to avoid them: live troubleshooting scenarios · Peer shadowing activity to observe experienced team members in action</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">3</div>
+            <div class="module-content">
+              <h4>Day 3 — Scenarios, QA & Performance Benchmarks</h4>
+              <p>Real-world scenario exercises simulating typical day-one-on-the-job challenges · Quality assurance expectations: accuracy standards, review processes, and self-checking habits · Introduction to performance benchmarks and how success is measured in the first 30/60/90 days · Q&A and open discussion to resolve remaining questions · Resources for continued learning and who to contact for ongoing support</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">+</div>
+            <div class="module-content">
+              <h4>Post-Onboarding Support</h4>
+              <p>30-day check-in structure with manager or L&D point of contact · Access to a centralized SharePoint resource hub with all training materials · Ongoing coaching available during performance ramp-up period · Feedback surveys at Day 7 and Day 30 to measure onboarding effectiveness</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section-title">Materials Created</div>
+        <div class="materials-list">
+          <span class="material-tag">3-Day Onboarding Facilitator Guide</span>
+          <span class="material-tag">New Hire Welcome Packet</span>
+          <span class="material-tag">Systems Quick Start Guide (1-Page)</span>
+          <span class="material-tag">Core Workflow Job Aids</span>
+          <span class="material-tag">Quick Reference Guide</span>
+          <span class="material-tag">Performance Benchmarks Checklist</span>
+          <span class="material-tag">30/60/90-Day Ramp-Up Tracker</span>
+          <span class="material-tag">Onboarding Feedback Survey</span>
+        </div>
+
+        <div class="project-section-title">Challenges & Solutions</div>
+        <div class="two-col" style="margin-bottom:28px;">
+          <div style="background:var(--light-gray);border-radius:8px;padding:18px 20px;">
+            <p style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Challenge</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Technical and non-technical new hires needed the same onboarding program but had vastly different baseline knowledge of systems and workflows, risking information overload for some and under-stimulation for others.</p>
+          </div>
+          <div style="background:rgba(26,74,138,0.05);border-radius:8px;padding:18px 20px;border-left:3px solid var(--blue);">
+            <p style="font-size:12px;font-weight:700;color:var(--blue);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Solution</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Designed modular content with a shared core track and role-specific breakout activities, ensuring all participants received relevant, appropriately-paced instruction without slowing down or leaving behind any group.</p>
+          </div>
+        </div>
+        <div class="two-col" style="margin-bottom:28px;">
+          <div style="background:var(--light-gray);border-radius:8px;padding:18px 20px;">
+            <p style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Challenge</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">New hires were frequently expected to be productive within their first week, but inconsistent onboarding left many feeling underprepared and requiring significant manager time for individual coaching.</p>
+          </div>
+          <div style="background:rgba(26,74,138,0.05);border-radius:8px;padding:18px 20px;border-left:3px solid var(--blue);">
+            <p style="font-size:12px;font-weight:700;color:var(--blue);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase;">Solution</p>
+            <p style="font-size:13px;color:var(--gray);line-height:1.6;">Introduced scenario-based practice and a 30/60/90-day performance benchmark structure, giving new hires clear expectations and reducing unplanned manager coaching by providing structured self-guided resources.</p>
+          </div>
+        </div>
+
+        <div class="project-section-title">Outcomes & Impact</div>
+        <ul class="outcomes-list">
+          <li>Reduced average onboarding time through structured, repeatable program design</li>
+          <li>Improved new hire confidence and early performance in core workflows</li>
+          <li>Decreased manager burden by providing self-service reference materials</li>
+          <li>Consistent onboarding experience regardless of cohort size or mix</li>
+          <li>Clear 30/60/90-day benchmarks aligned new hire expectations with organizational goals</li>
+          <li>Scalable program design adaptable to multiple roles and departments</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section">
+    <div class="section-label">
+      <span class="section-label-text">Skills & Tools</span>
+      <div class="section-label-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>L&D & Instructional Design</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Training Program Design</span>
+          <span class="skill-tag">Curriculum Development</span>
+          <span class="skill-tag">Virtual Facilitation</span>
+          <span class="skill-tag">Blended Learning</span>
+          <span class="skill-tag">Onboarding</span>
+          <span class="skill-tag">Job Aids & Toolkits</span>
+          <span class="skill-tag">Coaching</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>AI & Data</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">AI Data Annotation</span>
+          <span class="skill-tag">Model Evaluation</span>
+          <span class="skill-tag">Prompt Optimization</span>
+          <span class="skill-tag">Generative AI QA</span>
+          <span class="skill-tag">ML Data Labeling</span>
+          <span class="skill-tag">Python (Automation)</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Technology & Platforms</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Moodle</span>
+          <span class="skill-tag">Canvas</span>
+          <span class="skill-tag">Blackboard</span>
+          <span class="skill-tag">TalentLMS</span>
+          <span class="skill-tag">Docebo</span>
+          <span class="skill-tag">AgLearn</span>
+          <span class="skill-tag">Conservation Webinar Portal</span>
+          <span class="skill-tag">Articulate 360</span>
+          <span class="skill-tag">Rise</span>
+          <span class="skill-tag">Adobe Captivate</span>
+          <span class="skill-tag">SurveyMonkey</span>
+          <span class="skill-tag">Qualtrics</span>
+          <span class="skill-tag">Microsoft Forms</span>
+          <span class="skill-tag">SharePoint</span>
+          <span class="skill-tag">KoboToolbox</span>
+          <span class="skill-tag">Zoom / Teams</span>
+          <span class="skill-tag">Excel</span>
+          <span class="skill-tag">Smartsheets</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Process & Management</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Quality Assurance</span>
+          <span class="skill-tag">Process Improvement</span>
+          <span class="skill-tag">Lean Six Sigma</span>
+          <span class="skill-tag">Project Management</span>
+          <span class="skill-tag">M&E</span>
+          <span class="skill-tag">Cross-functional Collaboration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="section-label">
+      <span class="section-label-text">What Others Say</span>
+      <div class="section-label-line"></div>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">Tiffany has a rare ability to take complex technical processes and make them feel approachable for everyone in the room. Our team's data quality improved measurably after her training, and staff were still referencing her job aids months later.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">DR</div>
+          <div>
+            <div class="author-name">Dr. Denise Reeves</div>
+            <div class="author-title">Senior Program Director, International Development Organization</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">Working with Tiffany on our Science & Technology Division training program was seamless. She understood exactly what our staff needed, designed the curriculum with precision, and delivered it in a way that kept everyone engaged. The SharePoint resource hub she built is still our go-to reference today.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MC</div>
+          <div>
+            <div class="author-name">Marcus L. Carter</div>
+            <div class="author-title">Division Manager, USDA / NRCS</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">I came into the field training with almost no experience using digital survey tools. By Day 3, I was not only confident with KoboToolbox but was helping my teammates troubleshoot their devices. That is a testament to how well the program was structured and how patient and clear Tiffany was as a trainer.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AO</div>
+          <div>
+            <div class="author-name">Amara Osei</div>
+            <div class="author-title">Field Enumerator, PathWise Analytics Project</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">Tiffany brings a level of professionalism and instructional expertise that is hard to find. She does not just train — she thinks about the whole learning journey, from onboarding through long-term retention. Our new hire ramp-up time dropped significantly after she redesigned our onboarding program.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JW</div>
+          <div>
+            <div class="author-name">Jennifer M. Wallace</div>
+            <div class="author-title">HR Director, Federal Consulting Agency</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">What sets Tiffany apart is that she combines deep L&D expertise with a genuine understanding of data and quality assurance. She does not just teach people how to do a task — she teaches them why it matters and how to do it right. That mindset shows in every training she designs.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RP</div>
+          <div>
+            <div class="author-name">Raymond T. Patel</div>
+            <div class="author-title">MEL Advisor, International Consulting Firm</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="testimonial-text">Tiffany facilitated our system navigation training for a mixed group of technical and non-technical staff and somehow made every single person feel confident by the end. Her materials were clear, well-organized, and exactly what we needed. I would not hesitate to bring her back for our next training cycle.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SB</div>
+          <div>
+            <div class="author-name">Sandra B. Holloway</div>
+            <div class="author-title">Operations Manager, Government Support Services</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Tiffany M. Graves</div>
+    <div class="footer-tagline">"Transforming complex systems into clear, engaging learning experiences."</div>
+    <div class="footer-links">
+      <a href="mailto:tmgraves04&#64;gmail.com">tmgraves04&#64;gmail.com</a>
+      <span style="color:rgba(255,255,255,0.2)">·</span>
+      <a href="tel:4083158335">(408) 315-8335</a>
+      <span style="color:rgba(255,255,255,0.2)">·</span>
+      <a href="https://www.linkedin.com/in/tiffanymgraves" target="_blank">www.linkedin.com/in/tiffanymgraves</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
